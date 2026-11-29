@@ -7,304 +7,304 @@
     <generator>Hugo -- 0.145.0</generator>
     <language>en</language>
     <copyright>2024 Deuts Log</copyright>
-    <lastBuildDate>Mon, 02 Nov 2026 06:09:44 +0800</lastBuildDate>
+    <lastBuildDate>Wed, 25 Nov 2026 19:55:35 +0800</lastBuildDate>
     <atom:link href="https://deuts.org/x/all/index.xml" rel="self" type="application/rss+xml" />
     <item>
-      <title>Portable AI Studio - Local AI for Chat, Images and Speech</title>
-      <link>https://deuts.org/x/950-portable-ai-studio-local-ai-for-chat-images-and-speech/</link>
-      <pubDate>Mon, 02 Nov 2026 06:09:44 +0800</pubDate>
-      <guid>https://deuts.org/x/950-portable-ai-studio-local-ai-for-chat-images-and-speech/</guid>
-      <description>&lt;h3 class=&#34;linkding-title favicon-950&#34;&gt;&lt;a href=&#34;https://github.com/techjarves/Portable-Local-Studio&#34;&gt;Portable AI Studio - Local AI for Chat, Images and Speech&lt;/a&gt;&lt;/h3&gt;
+      <title>Limbic - Local Long-Term Memory for Hermes Agents</title>
+      <link>https://deuts.org/x/967-limbic-local-long-term-memory-for-hermes-agents/</link>
+      <pubDate>Wed, 25 Nov 2026 19:55:35 +0800</pubDate>
+      <guid>https://deuts.org/x/967-limbic-local-long-term-memory-for-hermes-agents/</guid>
+      <description>&lt;h3 class=&#34;linkding-title favicon-967&#34;&gt;&lt;a href=&#34;https://hermes-agent.nousresearch.com/marketplace/limbic&#34;&gt;Limbic - Local Long-Term Memory for Hermes Agents&lt;/a&gt;&lt;/h3&gt;
 &lt;style&gt;
-.favicon-950 {
+.favicon-967 {
+    background: url(&#39;https://bm.deuts.org/static/https_hermes_agent_nousresearch_com.png&#39;) no-repeat;
+    background-position: 0 4px;
+}
+&lt;/style&gt;
+
+&lt;blockquote class=&#34;linkding-description&#34;&gt;
+    Hermes marketplace plugin providing local long-term memory in a single SQLite file with bundled embedding and NLI models. Memories decay and reconsolidate with use, and recall abstains rather than guessing; no LLM calls, no telemetry.
+&lt;/blockquote&gt;</description>
+      <content:encoded><![CDATA[<h3 class="linkding-title favicon-967"><a href="https://hermes-agent.nousresearch.com/marketplace/limbic">Limbic - Local Long-Term Memory for Hermes Agents</a></h3>
+<style>
+.favicon-967 {
+    background: url('https://bm.deuts.org/static/https_hermes_agent_nousresearch_com.png') no-repeat;
+    background-position: 0 4px;
+}
+</style>
+
+<blockquote class="linkding-description">
+    Hermes marketplace plugin providing local long-term memory in a single SQLite file with bundled embedding and NLI models. Memories decay and reconsolidate with use, and recall abstains rather than guessing; no LLM calls, no telemetry.
+</blockquote>
+  
+]]></content:encoded>
+    </item>
+    <item>
+      <title>MediaRAG - Local Multimodal Semantic Search</title>
+      <link>https://deuts.org/x/966-mediarag-local-multimodal-semantic-search/</link>
+      <pubDate>Wed, 25 Nov 2026 19:52:44 +0800</pubDate>
+      <guid>https://deuts.org/x/966-mediarag-local-multimodal-semantic-search/</guid>
+      <description>&lt;h3 class=&#34;linkding-title favicon-966&#34;&gt;&lt;a href=&#34;https://hermes-agent.nousresearch.com/marketplace/mediarag&#34;&gt;MediaRAG - Local Multimodal Semantic Search&lt;/a&gt;&lt;/h3&gt;
+&lt;style&gt;
+.favicon-966 {
+    background: url(&#39;https://bm.deuts.org/static/https_hermes_agent_nousresearch_com.png&#39;) no-repeat;
+    background-position: 0 4px;
+}
+&lt;/style&gt;
+
+&lt;blockquote class=&#34;linkding-description&#34;&gt;
+    Hermes marketplace plugin and MCP server for local, offline semantic search across documents, images, audio and video, one index queried by meaning. Returns snippets, timestamps and thumbnails; runs fully offline after a one-time model download.
+&lt;/blockquote&gt;</description>
+      <content:encoded><![CDATA[<h3 class="linkding-title favicon-966"><a href="https://hermes-agent.nousresearch.com/marketplace/mediarag">MediaRAG - Local Multimodal Semantic Search</a></h3>
+<style>
+.favicon-966 {
+    background: url('https://bm.deuts.org/static/https_hermes_agent_nousresearch_com.png') no-repeat;
+    background-position: 0 4px;
+}
+</style>
+
+<blockquote class="linkding-description">
+    Hermes marketplace plugin and MCP server for local, offline semantic search across documents, images, audio and video, one index queried by meaning. Returns snippets, timestamps and thumbnails; runs fully offline after a one-time model download.
+</blockquote>
+  
+]]></content:encoded>
+    </item>
+    <item>
+      <title>Hermes Triage - Skill Chips for the Hermes Composer</title>
+      <link>https://deuts.org/x/965-hermes-triage-skill-chips-for-the-hermes-composer/</link>
+      <pubDate>Tue, 24 Nov 2026 06:08:40 +0800</pubDate>
+      <guid>https://deuts.org/x/965-hermes-triage-skill-chips-for-the-hermes-composer/</guid>
+      <description>&lt;h3 class=&#34;linkding-title favicon-965&#34;&gt;&lt;a href=&#34;https://github.com/Saderius/hermes-triage&#34;&gt;Hermes Triage - Skill Chips for the Hermes Composer&lt;/a&gt;&lt;/h3&gt;
+&lt;style&gt;
+.favicon-965 {
     background: url(&#39;https://bm.deuts.org/static/https_github_com.png&#39;) no-repeat;
     background-position: 0 4px;
 }
 &lt;/style&gt;
 
 &lt;blockquote class=&#34;linkding-description&#34;&gt;
-    Portable local AI interface for Windows, Linux, and macOS, combining GGUF language-model chat, Stable Diffusion image generation, Whisper transcription, and Kokoro text-to-speech. Includes model downloads and hardware-accelerated execution, with offline use once the required models and components are installed.
+    Desktop plugin that keeps a large skill library out of the model&amp;rsquo;s context: skills live in a searchable catalog, surface as suggestion chips while you type, and a skill&amp;rsquo;s text enters a turn only when attached or clearly requested.
 &lt;/blockquote&gt;</description>
-      <content:encoded><![CDATA[<h3 class="linkding-title favicon-950"><a href="https://github.com/techjarves/Portable-Local-Studio">Portable AI Studio - Local AI for Chat, Images and Speech</a></h3>
+      <content:encoded><![CDATA[<h3 class="linkding-title favicon-965"><a href="https://github.com/Saderius/hermes-triage">Hermes Triage - Skill Chips for the Hermes Composer</a></h3>
 <style>
-.favicon-950 {
+.favicon-965 {
     background: url('https://bm.deuts.org/static/https_github_com.png') no-repeat;
     background-position: 0 4px;
 }
 </style>
 
 <blockquote class="linkding-description">
-    Portable local AI interface for Windows, Linux, and macOS, combining GGUF language-model chat, Stable Diffusion image generation, Whisper transcription, and Kokoro text-to-speech. Includes model downloads and hardware-accelerated execution, with offline use once the required models and components are installed.
+    Desktop plugin that keeps a large skill library out of the model&rsquo;s context: skills live in a searchable catalog, surface as suggestion chips while you type, and a skill&rsquo;s text enters a turn only when attached or clearly requested.
 </blockquote>
   
 ]]></content:encoded>
     </item>
     <item>
-      <title>Blup - Publish Obsidian Notes as a Website</title>
-      <link>https://deuts.org/x/949-blup-publish-obsidian-notes-as-a-website/</link>
-      <pubDate>Thu, 29 Oct 2026 12:11:51 +0800</pubDate>
-      <guid>https://deuts.org/x/949-blup-publish-obsidian-notes-as-a-website/</guid>
-      <description>&lt;h3 class=&#34;linkding-title favicon-949&#34;&gt;&lt;a href=&#34;https://getblup.pages.dev/&#34;&gt;Blup - Publish Obsidian Notes as a Website&lt;/a&gt;&lt;/h3&gt;
+      <title>T3 Code - Open-Source Control Plane for Coding Agents</title>
+      <link>https://deuts.org/x/964-t3-code-open-source-control-plane-for-coding-agents/</link>
+      <pubDate>Mon, 23 Nov 2026 22:39:27 +0800</pubDate>
+      <guid>https://deuts.org/x/964-t3-code-open-source-control-plane-for-coding-agents/</guid>
+      <description>&lt;h3 class=&#34;linkding-title favicon-964&#34;&gt;&lt;a href=&#34;https://github.com/pingdotgg/t3code&#34;&gt;T3 Code - Open-Source Control Plane for Coding Agents&lt;/a&gt;&lt;/h3&gt;
 &lt;style&gt;
-.favicon-949 {
-    background: url(&#39;https://bm.deuts.org/static/https_getblup_pages_dev.png&#39;) no-repeat;
-    background-position: 0 4px;
-}
-&lt;/style&gt;
-
-&lt;blockquote class=&#34;linkding-description&#34;&gt;
-    Open-source publishing tool that turns an Obsidian folder into a Hugo-powered blog or product site. Supports offline writing and previews, GitHub note sync, and deployment to Cloudflare Pages or GitHub Pages, with built-in search, themes, and custom-domain support.
-&lt;/blockquote&gt;</description>
-      <content:encoded><![CDATA[<h3 class="linkding-title favicon-949"><a href="https://getblup.pages.dev/">Blup - Publish Obsidian Notes as a Website</a></h3>
-<style>
-.favicon-949 {
-    background: url('https://bm.deuts.org/static/https_getblup_pages_dev.png') no-repeat;
-    background-position: 0 4px;
-}
-</style>
-
-<blockquote class="linkding-description">
-    Open-source publishing tool that turns an Obsidian folder into a Hugo-powered blog or product site. Supports offline writing and previews, GitHub note sync, and deployment to Cloudflare Pages or GitHub Pages, with built-in search, themes, and custom-domain support.
-</blockquote>
-  
-]]></content:encoded>
-    </item>
-    <item>
-      <title>Pinchflat-NGX - Self-Hosted YouTube Media Manager</title>
-      <link>https://deuts.org/x/948-pinchflat-ngx-self-hosted-youtube-media-manager/</link>
-      <pubDate>Fri, 23 Oct 2026 23:22:08 +0800</pubDate>
-      <guid>https://deuts.org/x/948-pinchflat-ngx-self-hosted-youtube-media-manager/</guid>
-      <description>&lt;h3 class=&#34;linkding-title favicon-948&#34;&gt;&lt;a href=&#34;https://github.com/TheBadFella/Pinchflat-NGX&#34;&gt;Pinchflat-NGX - Self-Hosted YouTube Media Manager&lt;/a&gt;&lt;/h3&gt;
-&lt;style&gt;
-.favicon-948 {
+.favicon-964 {
     background: url(&#39;https://bm.deuts.org/static/https_github_com.png&#39;) no-repeat;
     background-position: 0 4px;
 }
 &lt;/style&gt;
 
 &lt;blockquote class=&#34;linkding-description&#34;&gt;
-    Enhanced fork of Pinchflat for downloading and managing YouTube media, with a Material-design interface, PostgreSQL support, and OIDC single sign-on. Offers Docker deployment and optional local download staging before completed files are moved to the media library.
+    Open-source control plane that runs coding agents (Claude Code, Codex, Cursor, OpenCode and more) on your machine with one interface across desktop, web and phone. Threads work in separate git worktrees; review diffs and open pull requests with one button.
 &lt;/blockquote&gt;</description>
-      <content:encoded><![CDATA[<h3 class="linkding-title favicon-948"><a href="https://github.com/TheBadFella/Pinchflat-NGX">Pinchflat-NGX - Self-Hosted YouTube Media Manager</a></h3>
+      <content:encoded><![CDATA[<h3 class="linkding-title favicon-964"><a href="https://github.com/pingdotgg/t3code">T3 Code - Open-Source Control Plane for Coding Agents</a></h3>
 <style>
-.favicon-948 {
+.favicon-964 {
     background: url('https://bm.deuts.org/static/https_github_com.png') no-repeat;
     background-position: 0 4px;
 }
 </style>
 
 <blockquote class="linkding-description">
-    Enhanced fork of Pinchflat for downloading and managing YouTube media, with a Material-design interface, PostgreSQL support, and OIDC single sign-on. Offers Docker deployment and optional local download staging before completed files are moved to the media library.
+    Open-source control plane that runs coding agents (Claude Code, Codex, Cursor, OpenCode and more) on your machine with one interface across desktop, web and phone. Threads work in separate git worktrees; review diffs and open pull requests with one button.
 </blockquote>
   
 ]]></content:encoded>
     </item>
     <item>
-      <title>Yarrtube - Self-Hosted YouTube Channel and Playlist Downloader</title>
-      <link>https://deuts.org/x/947-yarrtube-self-hosted-youtube-channel-and-playlist-downloader/</link>
-      <pubDate>Fri, 23 Oct 2026 23:21:30 +0800</pubDate>
-      <guid>https://deuts.org/x/947-yarrtube-self-hosted-youtube-channel-and-playlist-downloader/</guid>
-      <description>&lt;h3 class=&#34;linkding-title favicon-947&#34;&gt;&lt;a href=&#34;https://github.com/sergigp/yarrtube&#34;&gt;Yarrtube - Self-Hosted YouTube Channel and Playlist Downloader&lt;/a&gt;&lt;/h3&gt;
+      <title>Inkvoice - Open-Source Invoicing for Freelancers</title>
+      <link>https://deuts.org/x/963-inkvoice-open-source-invoicing-for-freelancers/</link>
+      <pubDate>Sat, 14 Nov 2026 06:31:05 +0800</pubDate>
+      <guid>https://deuts.org/x/963-inkvoice-open-source-invoicing-for-freelancers/</guid>
+      <description>&lt;h3 class=&#34;linkding-title favicon-963&#34;&gt;&lt;a href=&#34;https://github.com/pigontech/inkvoice&#34;&gt;Inkvoice - Open-Source Invoicing for Freelancers&lt;/a&gt;&lt;/h3&gt;
 &lt;style&gt;
-.favicon-947 {
+.favicon-963 {
     background: url(&#39;https://bm.deuts.org/static/https_github_com.png&#39;) no-repeat;
     background-position: 0 4px;
 }
 &lt;/style&gt;
 
 &lt;blockquote class=&#34;linkding-description&#34;&gt;
-    Self-hosted service built on yt-dlp that monitors YouTube channels and public playlists, automatically downloading new videos to local storage. Runs via Docker on a NAS or computer, with browser playback and support for Plex, Jellyfin, and Kodi.
+    Self-hostable open-source invoicing for freelancers and small teams: invoices, quotes and recurring billing, Stripe and PayPal payments, expenses and multi-currency reports. Single SQLite file around 50 MB of RAM, with iOS and Android apps.
 &lt;/blockquote&gt;</description>
-      <content:encoded><![CDATA[<h3 class="linkding-title favicon-947"><a href="https://github.com/sergigp/yarrtube">Yarrtube - Self-Hosted YouTube Channel and Playlist Downloader</a></h3>
+      <content:encoded><![CDATA[<h3 class="linkding-title favicon-963"><a href="https://github.com/pigontech/inkvoice">Inkvoice - Open-Source Invoicing for Freelancers</a></h3>
 <style>
-.favicon-947 {
+.favicon-963 {
     background: url('https://bm.deuts.org/static/https_github_com.png') no-repeat;
     background-position: 0 4px;
 }
 </style>
 
 <blockquote class="linkding-description">
-    Self-hosted service built on yt-dlp that monitors YouTube channels and public playlists, automatically downloading new videos to local storage. Runs via Docker on a NAS or computer, with browser playback and support for Plex, Jellyfin, and Kodi.
+    Self-hostable open-source invoicing for freelancers and small teams: invoices, quotes and recurring billing, Stripe and PayPal payments, expenses and multi-currency reports. Single SQLite file around 50 MB of RAM, with iOS and Android apps.
 </blockquote>
   
 ]]></content:encoded>
     </item>
     <item>
-      <title>Helpdock - Self-Hosted Customer Support Platform</title>
-      <link>https://deuts.org/x/946-helpdock-self-hosted-customer-support-platform/</link>
-      <pubDate>Fri, 23 Oct 2026 23:18:34 +0800</pubDate>
-      <guid>https://deuts.org/x/946-helpdock-self-hosted-customer-support-platform/</guid>
-      <description>&lt;h3 class=&#34;linkding-title favicon-946&#34;&gt;&lt;a href=&#34;https://github.com/Docker-Hunterpedia/Helpdock&#34;&gt;Helpdock - Self-Hosted Customer Support Platform&lt;/a&gt;&lt;/h3&gt;
+      <title>Rolodex - Self-Hosted Address Book and Calendar</title>
+      <link>https://deuts.org/x/962-rolodex-self-hosted-address-book-and-calendar/</link>
+      <pubDate>Sat, 14 Nov 2026 06:30:58 +0800</pubDate>
+      <guid>https://deuts.org/x/962-rolodex-self-hosted-address-book-and-calendar/</guid>
+      <description>&lt;h3 class=&#34;linkding-title favicon-962&#34;&gt;&lt;a href=&#34;https://github.com/Rolodex-PRM/rolodex&#34;&gt;Rolodex - Self-Hosted Address Book and Calendar&lt;/a&gt;&lt;/h3&gt;
 &lt;style&gt;
-.favicon-946 {
+.favicon-962 {
     background: url(&#39;https://bm.deuts.org/static/https_github_com.png&#39;) no-repeat;
     background-position: 0 4px;
 }
 &lt;/style&gt;
 
 &lt;blockquote class=&#34;linkding-description&#34;&gt;
-    Open-source alternative to Zendesk and Zoho Desk combining support tickets, a help center, a live-chat widget, and grounded AI assistance. Supports multiple brands from a single self-hosted deployment, bringing customer-support tools together in one platform.
+    Self-hosted address book, calendar and relationship history that records how you know someone. Phones sync over CardDAV and CalDAV, and an MCP add-on exposes read-only contact tools to AI clients.
 &lt;/blockquote&gt;</description>
-      <content:encoded><![CDATA[<h3 class="linkding-title favicon-946"><a href="https://github.com/Docker-Hunterpedia/Helpdock">Helpdock - Self-Hosted Customer Support Platform</a></h3>
+      <content:encoded><![CDATA[<h3 class="linkding-title favicon-962"><a href="https://github.com/Rolodex-PRM/rolodex">Rolodex - Self-Hosted Address Book and Calendar</a></h3>
 <style>
-.favicon-946 {
+.favicon-962 {
     background: url('https://bm.deuts.org/static/https_github_com.png') no-repeat;
     background-position: 0 4px;
 }
 </style>
 
 <blockquote class="linkding-description">
-    Open-source alternative to Zendesk and Zoho Desk combining support tickets, a help center, a live-chat widget, and grounded AI assistance. Supports multiple brands from a single self-hosted deployment, bringing customer-support tools together in one platform.
+    Self-hosted address book, calendar and relationship history that records how you know someone. Phones sync over CardDAV and CalDAV, and an MCP add-on exposes read-only contact tools to AI clients.
 </blockquote>
   
 ]]></content:encoded>
     </item>
     <item>
-      <title>Gofer - Self-Hosted Email, Contacts and Calendar</title>
-      <link>https://deuts.org/x/945-gofer-self-hosted-email-contacts-and-calendar/</link>
-      <pubDate>Fri, 23 Oct 2026 23:16:15 +0800</pubDate>
-      <guid>https://deuts.org/x/945-gofer-self-hosted-email-contacts-and-calendar/</guid>
-      <description>&lt;h3 class=&#34;linkding-title favicon-945&#34;&gt;&lt;a href=&#34;https://github.com/cristianadrielbraun/gofer&#34;&gt;Gofer - Self-Hosted Email, Contacts and Calendar&lt;/a&gt;&lt;/h3&gt;
+      <title>Nod - Personal Agent with Its Own Computer</title>
+      <link>https://deuts.org/x/961-nod-personal-agent-with-its-own-computer/</link>
+      <pubDate>Sat, 14 Nov 2026 05:35:30 +0800</pubDate>
+      <guid>https://deuts.org/x/961-nod-personal-agent-with-its-own-computer/</guid>
+      <description>&lt;h3 class=&#34;linkding-title favicon-961&#34;&gt;&lt;a href=&#34;https://nod.n8n.io/&#34;&gt;Nod - Personal Agent with Its Own Computer&lt;/a&gt;&lt;/h3&gt;
 &lt;style&gt;
-.favicon-945 {
+.favicon-961 {
+    background: url(&#39;https://bm.deuts.org/static/https_nod_n8n_io.png&#39;) no-repeat;
+    background-position: 0 4px;
+}
+&lt;/style&gt;
+
+&lt;blockquote class=&#34;linkding-description&#34;&gt;
+    Open-source personal agent from the n8n team that runs on your machine and takes on real errands: chasing invoices, prepping call briefs, drafting replies and cancelling trials. Asks before acting; reports zero unapproved actions across 678 test runs.
+&lt;/blockquote&gt;</description>
+      <content:encoded><![CDATA[<h3 class="linkding-title favicon-961"><a href="https://nod.n8n.io/">Nod - Personal Agent with Its Own Computer</a></h3>
+<style>
+.favicon-961 {
+    background: url('https://bm.deuts.org/static/https_nod_n8n_io.png') no-repeat;
+    background-position: 0 4px;
+}
+</style>
+
+<blockquote class="linkding-description">
+    Open-source personal agent from the n8n team that runs on your machine and takes on real errands: chasing invoices, prepping call briefs, drafting replies and cancelling trials. Asks before acting; reports zero unapproved actions across 678 test runs.
+</blockquote>
+  
+]]></content:encoded>
+    </item>
+    <item>
+      <title>plMail - Self-Hosted Gmail-Style Mail Client</title>
+      <link>https://deuts.org/x/960-plmail-self-hosted-gmail-style-mail-client/</link>
+      <pubDate>Sat, 14 Nov 2026 05:26:30 +0800</pubDate>
+      <guid>https://deuts.org/x/960-plmail-self-hosted-gmail-style-mail-client/</guid>
+      <description>&lt;h3 class=&#34;linkding-title favicon-960&#34;&gt;&lt;a href=&#34;https://github.com/karatektus/pl_mail&#34;&gt;plMail - Self-Hosted Gmail-Style Mail Client&lt;/a&gt;&lt;/h3&gt;
+&lt;style&gt;
+.favicon-960 {
     background: url(&#39;https://bm.deuts.org/static/https_github_com.png&#39;) no-repeat;
     background-position: 0 4px;
 }
 &lt;/style&gt;
 
 &lt;blockquote class=&#34;linkding-description&#34;&gt;
-    Self-hosted, multi-account email client supporting JMAP, IMAP, and SMTP, plus direct Gmail and Outlook API integrations. Includes contacts and calendar features, with a web interface built using Go, templ, and HTMX and SQLite for storage.
+    Self-hosted, Gmail-style webmail client with multi-account IMAP, threaded conversations and real-time push via IMAP IDLE and Mercure. Built with Symfony and FrankenPHP under AGPL; clone and docker compose up.
 &lt;/blockquote&gt;</description>
-      <content:encoded><![CDATA[<h3 class="linkding-title favicon-945"><a href="https://github.com/cristianadrielbraun/gofer">Gofer - Self-Hosted Email, Contacts and Calendar</a></h3>
+      <content:encoded><![CDATA[<h3 class="linkding-title favicon-960"><a href="https://github.com/karatektus/pl_mail">plMail - Self-Hosted Gmail-Style Mail Client</a></h3>
 <style>
-.favicon-945 {
+.favicon-960 {
     background: url('https://bm.deuts.org/static/https_github_com.png') no-repeat;
     background-position: 0 4px;
 }
 </style>
 
 <blockquote class="linkding-description">
-    Self-hosted, multi-account email client supporting JMAP, IMAP, and SMTP, plus direct Gmail and Outlook API integrations. Includes contacts and calendar features, with a web interface built using Go, templ, and HTMX and SQLite for storage.
+    Self-hosted, Gmail-style webmail client with multi-account IMAP, threaded conversations and real-time push via IMAP IDLE and Mercure. Built with Symfony and FrankenPHP under AGPL; clone and docker compose up.
 </blockquote>
   
 ]]></content:encoded>
     </item>
     <item>
-      <title>DailyHub - Self-Hosted Projects, Tasks and Habits Dashboard</title>
-      <link>https://deuts.org/x/944-dailyhub-self-hosted-projects-tasks-and-habits-dashboard/</link>
-      <pubDate>Sat, 17 Oct 2026 00:06:27 +0800</pubDate>
-      <guid>https://deuts.org/x/944-dailyhub-self-hosted-projects-tasks-and-habits-dashboard/</guid>
-      <description>&lt;h3 class=&#34;linkding-title favicon-944&#34;&gt;&lt;a href=&#34;https://github.com/baselhusam/daily-hub&#34;&gt;DailyHub - Self-Hosted Projects, Tasks and Habits Dashboard&lt;/a&gt;&lt;/h3&gt;
+      <title>Exa - Search API for AI Agents</title>
+      <link>https://deuts.org/x/959-exa-search-api-for-ai-agents/</link>
+      <pubDate>Fri, 13 Nov 2026 06:31:17 +0800</pubDate>
+      <guid>https://deuts.org/x/959-exa-search-api-for-ai-agents/</guid>
+      <description>&lt;h3 class=&#34;linkding-title favicon-959&#34;&gt;&lt;a href=&#34;https://exa.ai/&#34;&gt;Exa - Search API for AI Agents&lt;/a&gt;&lt;/h3&gt;
 &lt;style&gt;
-.favicon-944 {
-    background: url(&#39;https://bm.deuts.org/static/https_github_com.png&#39;) no-repeat;
+.favicon-959 {
+    background: url(&#39;https://bm.deuts.org/static/https_exa_ai.png&#39;) no-repeat;
     background-position: 0 4px;
 }
 &lt;/style&gt;
 
 &lt;blockquote class=&#34;linkding-description&#34;&gt;
-    Single-user productivity dashboard for managing multiple projects, tasks, and daily habits in one place. Runs locally or self-hosted using Next.js and SQLite, keeping data on your own machine without a cloud account, with npm and Docker deployment options.
+    Web search API built for AI agents with its own web index and meaning-based retrieval. Search, Contents, Agent and Monitors endpoints plus an MCP server return ranked URLs, excerpts and citations to ground agent answers.
 &lt;/blockquote&gt;</description>
-      <content:encoded><![CDATA[<h3 class="linkding-title favicon-944"><a href="https://github.com/baselhusam/daily-hub">DailyHub - Self-Hosted Projects, Tasks and Habits Dashboard</a></h3>
+      <content:encoded><![CDATA[<h3 class="linkding-title favicon-959"><a href="https://exa.ai/">Exa - Search API for AI Agents</a></h3>
 <style>
-.favicon-944 {
-    background: url('https://bm.deuts.org/static/https_github_com.png') no-repeat;
+.favicon-959 {
+    background: url('https://bm.deuts.org/static/https_exa_ai.png') no-repeat;
     background-position: 0 4px;
 }
 </style>
 
 <blockquote class="linkding-description">
-    Single-user productivity dashboard for managing multiple projects, tasks, and daily habits in one place. Runs locally or self-hosted using Next.js and SQLite, keeping data on your own machine without a cloud account, with npm and Docker deployment options.
+    Web search API built for AI agents with its own web index and meaning-based retrieval. Search, Contents, Agent and Monitors endpoints plus an MCP server return ranked URLs, excerpts and citations to ground agent answers.
 </blockquote>
   
 ]]></content:encoded>
     </item>
     <item>
-      <title>Contrack - Self-Hosted Personal CRM and Contact Enrichment</title>
-      <link>https://deuts.org/x/943-contrack-self-hosted-personal-crm-and-contact-enrichment/</link>
-      <pubDate>Sat, 17 Oct 2026 00:05:12 +0800</pubDate>
-      <guid>https://deuts.org/x/943-contrack-self-hosted-personal-crm-and-contact-enrichment/</guid>
-      <description>&lt;h3 class=&#34;linkding-title favicon-943&#34;&gt;&lt;a href=&#34;https://github.com/arvarik/contrack&#34;&gt;Contrack - Self-Hosted Personal CRM and Contact Enrichment&lt;/a&gt;&lt;/h3&gt;
+      <title>TinyFish - Web Infrastructure for AI Agents</title>
+      <link>https://deuts.org/x/958-tinyfish-web-infrastructure-for-ai-agents/</link>
+      <pubDate>Fri, 13 Nov 2026 06:31:00 +0800</pubDate>
+      <guid>https://deuts.org/x/958-tinyfish-web-infrastructure-for-ai-agents/</guid>
+      <description>&lt;h3 class=&#34;linkding-title favicon-958&#34;&gt;&lt;a href=&#34;https://www.tinyfish.ai/&#34;&gt;TinyFish - Web Infrastructure for AI Agents&lt;/a&gt;&lt;/h3&gt;
 &lt;style&gt;
-.favicon-943 {
-    background: url(&#39;https://bm.deuts.org/static/https_github_com.png&#39;) no-repeat;
+.favicon-958 {
+    background: url(&#39;https://bm.deuts.org/static/https_www_tinyfish_ai.png&#39;) no-repeat;
     background-position: 0 4px;
 }
 &lt;/style&gt;
 
 &lt;blockquote class=&#34;linkding-description&#34;&gt;
-    Self-hosted personal CRM for importing, deduplicating, enriching, and tracking personal and professional contacts. Combines relationship notes, follow-up reminders, birthdays, and private contact search, with optional AI-assisted profile enrichment and Docker deployment on your own machine or server.
+    Web platform for AI agents covering search, page extraction, cloud browsing, multi-step automation and page monitoring behind one API key. TinySearch and TinyFetch are free; agents can sign into portals with credentials hidden from the model.
 &lt;/blockquote&gt;</description>
-      <content:encoded><![CDATA[<h3 class="linkding-title favicon-943"><a href="https://github.com/arvarik/contrack">Contrack - Self-Hosted Personal CRM and Contact Enrichment</a></h3>
+      <content:encoded><![CDATA[<h3 class="linkding-title favicon-958"><a href="https://www.tinyfish.ai/">TinyFish - Web Infrastructure for AI Agents</a></h3>
 <style>
-.favicon-943 {
-    background: url('https://bm.deuts.org/static/https_github_com.png') no-repeat;
+.favicon-958 {
+    background: url('https://bm.deuts.org/static/https_www_tinyfish_ai.png') no-repeat;
     background-position: 0 4px;
 }
 </style>
 
 <blockquote class="linkding-description">
-    Self-hosted personal CRM for importing, deduplicating, enriching, and tracking personal and professional contacts. Combines relationship notes, follow-up reminders, birthdays, and private contact search, with optional AI-assisted profile enrichment and Docker deployment on your own machine or server.
-</blockquote>
-  
-]]></content:encoded>
-    </item>
-    <item>
-      <title>Scrapling - Python Web Scraping and Crawling Framework</title>
-      <link>https://deuts.org/x/942-scrapling-python-web-scraping-and-crawling-framework/</link>
-      <pubDate>Thu, 15 Oct 2026 16:22:21 +0800</pubDate>
-      <guid>https://deuts.org/x/942-scrapling-python-web-scraping-and-crawling-framework/</guid>
-      <description>&lt;h3 class=&#34;linkding-title favicon-942&#34;&gt;&lt;a href=&#34;https://github.com/D4Vinci/Scrapling&#34;&gt;Scrapling - Python Web Scraping and Crawling Framework&lt;/a&gt;&lt;/h3&gt;
-&lt;style&gt;
-.favicon-942 {
-    background: url(&#39;https://bm.deuts.org/static/https_github_com.png&#39;) no-repeat;
-    background-position: 0 4px;
-}
-&lt;/style&gt;
-
-&lt;blockquote class=&#34;linkding-description&#34;&gt;
-    Python framework combining HTTP requests, browser-based JavaScript rendering, adaptive element tracking, and data extraction. Supports single-page scraping and concurrent crawls, with reusable sessions, proxy rotation, automatic retries, pause-and-resume support, and built-in data exports.
-&lt;/blockquote&gt;</description>
-      <content:encoded><![CDATA[<h3 class="linkding-title favicon-942"><a href="https://github.com/D4Vinci/Scrapling">Scrapling - Python Web Scraping and Crawling Framework</a></h3>
-<style>
-.favicon-942 {
-    background: url('https://bm.deuts.org/static/https_github_com.png') no-repeat;
-    background-position: 0 4px;
-}
-</style>
-
-<blockquote class="linkding-description">
-    Python framework combining HTTP requests, browser-based JavaScript rendering, adaptive element tracking, and data extraction. Supports single-page scraping and concurrent crawls, with reusable sessions, proxy rotation, automatic retries, pause-and-resume support, and built-in data exports.
-</blockquote>
-  
-]]></content:encoded>
-    </item>
-    <item>
-      <title>Folio - Git-Backed Team Wiki</title>
-      <link>https://deuts.org/x/941-folio-git-backed-team-wiki/</link>
-      <pubDate>Sun, 11 Oct 2026 00:40:11 +0800</pubDate>
-      <guid>https://deuts.org/x/941-folio-git-backed-team-wiki/</guid>
-      <description>&lt;h3 class=&#34;linkding-title favicon-941&#34;&gt;&lt;a href=&#34;https://github.com/evergreen-it-dev/folio&#34;&gt;Folio - Git-Backed Team Wiki&lt;/a&gt;&lt;/h3&gt;
-&lt;style&gt;
-.favicon-941 {
-    background: url(&#39;https://bm.deuts.org/static/https_github_com.png&#39;) no-repeat;
-    background-position: 0 4px;
-}
-&lt;/style&gt;
-
-&lt;blockquote class=&#34;linkding-description&#34;&gt;
-    Folio is a self-hosted team wiki where content lives as ordinary files in Git, with real-time collaborative editing, tables, whiteboards, offline support, and built-in AI and MCP integration. Run it with Docker; the repository includes its code and project documentation.
-&lt;/blockquote&gt;</description>
-      <content:encoded><![CDATA[<h3 class="linkding-title favicon-941"><a href="https://github.com/evergreen-it-dev/folio">Folio - Git-Backed Team Wiki</a></h3>
-<style>
-.favicon-941 {
-    background: url('https://bm.deuts.org/static/https_github_com.png') no-repeat;
-    background-position: 0 4px;
-}
-</style>
-
-<blockquote class="linkding-description">
-    Folio is a self-hosted team wiki where content lives as ordinary files in Git, with real-time collaborative editing, tables, whiteboards, offline support, and built-in AI and MCP integration. Run it with Docker; the repository includes its code and project documentation.
+    Web platform for AI agents covering search, page extraction, cloud browsing, multi-step automation and page monitoring behind one API key. TinySearch and TinyFetch are free; agents can sign into portals with credentials hidden from the model.
 </blockquote>
   
 ]]></content:encoded>
